@@ -8,7 +8,7 @@ item replace entity @p hotbar.8 with nether_star{display:{Name:'[{"text":"Menu",
 ```
 # tick.mcfunction #
 execute if entity @a[nbt={SelectedItem:{id:"minecraft:nether_star",tag:{display:{Name:'[{"text":"Menu","italic":false}]'}}}}] run function copecraft:menus/chest-menu-open
-execute if entity @a[nbt=!{SelectedItem:{id:"minecraft:nether_star",tag:{display:{Name:'[{"text":"Menu","italic":false}]'}}}}] run tp @e[type=minecraft:chest_minecart] 0 -250 0
+execute if entity @a[nbt=!{SelectedItem:{id:"minecraft:nether_star",tag:{display:{Name:'[{"text":"Menu","italic":false}]'}}}}] run tp @e[tag=menu_chest] 0 -250 0
 ```
 
 ```
