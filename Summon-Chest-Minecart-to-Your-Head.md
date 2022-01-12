@@ -13,9 +13,9 @@ execute if entity @a[nbt=!{SelectedItem:{id:"minecraft:nether_star",tag:{display
 
 ```
 # copecraft\menus\chest-menu-open.mcfunction #
-execute unless entity @e[tag=menu-chest] run summon minecraft:chest_minecart -42 320 -42 {CustomName:'"Menu Chest"',CustomDisplayTile:1b,DisplayState:{Name:"minecraft:air"},Silent:1,Tags:["menu-chest"]}
+execute unless entity @e[tag=menu_chest] run summon minecraft:chest_minecart -42 320 -42 {CustomName:'"Menu Chest"',CustomDisplayTile:1b,DisplayState:{Name:"minecraft:air"},Silent:1,Tags:["menu_chest"]}
 execute at @e[nbt={SelectedItem:{id:"minecraft:nether_star",tag:{display:{Name:'[{"text":"Menu","italic":false}]'}}}}] run tp @e[tag=menu-chest] ~ ~1.2 ~
-item replace entity @e[tag=menu-chest] container.13 with minecraft:barrier
+item replace entity @e[tag=menu_chest] container.13 with minecraft:barrier
 ```
 
 **Description** <br>
