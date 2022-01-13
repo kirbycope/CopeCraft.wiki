@@ -3,9 +3,9 @@
 The Data and Resource Pack are the works of [@bluecommands](https://twitter.com/bluecommands). Join their discord, https://discord.com/invite/g6zHaNC.
 
 ## How to Add to Your Datapack
-1. Download the [Datapack](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/invisible_minecart_datapack.zip)
+1. Download the [Datapack](https://github.com/kirbycope/CopeCraft/raw/main/datapacks/invisible_minecart_datapack.zip)
 1. Move the .zip file into `{yourDatapack}\datapacks`
-1. Download the [Resource Pack](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/Invisible%20Minecart%20Resource%20Pack.zip)
+1. Download the [Resource Pack](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/invisible_minecart_resourcepack.zip)
 1. Move the .zip file into `{gameDirectory}\resourcepacks`
    * Due to https://bugs.mojang.com/browse/MC-73716 you will need to load the resource pack manually
    * Otherwise, you can rename the zip file to "resources.zip" and place the root of your save/world
