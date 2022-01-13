@@ -28,4 +28,5 @@ data merge entity @s[type=hopper_minecart] {CustomDisplayTile:1,DisplayState:{Na
 tag @s add invisible_minecart
 ```
 
-Object tags are merged based on the minecart's type. Each minecart is given a command block to "hold". Each type of minecart gets the command block facing a certain direction.
+Object tags are set based on the minecart's type. Each minecart is given a command block to "hold". Each type of minecart gets the command block facing a certain direction. Then we give it the tag "invisible_minceart" so that `tick.mcfunction` doesn't run for this minecart again.
+
