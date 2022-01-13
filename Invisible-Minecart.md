@@ -1,3 +1,4 @@
+![Invisible Minecart](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/2022-01-12_18-58-33.gif)
 ## Credits
 The Resource Pack is the work of [@bluecommands](https://twitter.com/bluecommands). Join their discord, https://discord.com/invite/g6zHaNC.
 
