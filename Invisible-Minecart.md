@@ -6,6 +6,8 @@ The Resource Pack is the work of [@bluecommands](https://twitter.com/bluecommand
 1. Move the .zip file into `{yourDatapack}\datapacks`
 1. Download the [Resource Pack](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/Invisible%20Minecart%20Resource%20Pack.zip)
 1. Move the .zip file into `{gameDirectory}\resourcepacks`
+   * Due to https://bugs.mojang.com/browse/MC-73716 you will need to load the resource pack manually
+   * Otherwise, you can rename the zip file to "resources.zip" and place the root of your save/world
 1. To use run the following command <br>
    `summon minecraft:chest_minecart ~ ~1 ~ {Silent:1b,Tags:["invisible_minecart"],CustomDisplayTile:1b,CustomName:'{"text":"Menu"}',DisplayState:{Name:"minecraft:air"}}`
 
