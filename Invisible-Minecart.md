@@ -9,8 +9,11 @@ The Data and Resource Pack is the work of [@bluecommands](https://twitter.com/bl
 1. Move the .zip file into `{gameDirectory}\resourcepacks`
    * Due to https://bugs.mojang.com/browse/MC-73716 you will need to load the resource pack manually
    * Otherwise, you can rename the zip file to "resources.zip" and place the root of your save/world
-1. To use run the following command <br>
-   `summon minecraft:chest_minecart ~ ~1 ~ {Silent:1b,Tags:["invisible_minecart"],CustomDisplayTile:1b,CustomName:'{"text":"Menu"}',DisplayState:{Name:"minecraft:air"}}`
+1. To summon an invisible Chest Minecart run
+   ```
+   summon minecraft:chest_minecart ~ ~1 ~ {Silent:1b,Tags:["invisible_minecart"],CustomDisplayTile:1b,CustomName:'{"text":"Menu"}',DisplayState:{Name:"minecraft:air"}}
+   ```
+**Note:** The tag "invisible_minecart" just tells the data pack not to process this minecart. By default, all minecarts will be invisible when the resource pack is active.
 
 ## How It Works
 
@@ -29,7 +32,7 @@ data merge entity @s[type=tnt_minecart] {CustomDisplayTile:1,DisplayState:{Name:
 data merge entity @s[type=hopper_minecart] {CustomDisplayTile:1,DisplayState:{Name:"minecraft:command_block",Properties:{conditional:"true",facing:"west"}},DisplayOffset:4}
 tag @s add invisible_minecart
 ```
-Object tags are set based on the minecart's type. Each minecart is given a command block to "hold". Each type of minecart gets the command block facing a certain direction. Then we give it the tag "invisible_minceart" so that `data\menu\functions\main.mcfunction` doesn't pick up processed minecarts. Note: The tag "invisible_minceart" just tells the datapack not to merge data tags again. By default all minecarts will be invisible.
+Object tags are set based on the minecart's type. Each minecart is given a command block to "hold". Each type of minecart gets the command block facing a certain direction. Then we give it the tag "invisible_minceart" so that `data\menu\functions\main.mcfunction` doesn't pick up processed minecarts.
 
 ### assets\minecraft\blockstates\command_block.json
 ```
