@@ -7,15 +7,14 @@ item replace entity @s hotbar.8 with minecraft:nether_star{display:{Name:'[{"tex
 
 ```
 # tick.mcfunction #
-execute if entity @a[nbt={SelectedItem:{id:"minecraft:nether_star",tag:{display:{Name:'[{"text":"Menu","italic":false}]'}}}}] run function copecraft:menus/chest-menu-open
-execute if entity @a[nbt=!{SelectedItem:{id:"minecraft:nether_star",tag:{display:{Name:'[{"text":"Menu","italic":false}]'}}}}] run tp @e[tag=menu_chest] 0 -250 0
+execute as @a[nbt={SelectedItem:{tag:{MenuStar:1b}}}] run function copecraft:menus/chest-menu-open
+execute as @a[nbt=!{SelectedItem:{tag:{MenuStar:1b}}}] run tp @e[tag=menu_chest] 0 -250 0
 ```
 
 ```
 # copecraft\menus\chest-menu-open.mcfunction #
 execute if entity @e[tag=menu_chest] at @s run tp @e[tag=menu_chest] ~ ~1.2 ~
 execute unless entity @e[tag=menu_chest] at @s run summon minecraft:chest_minecart ~ ~1.2 ~ {CustomDisplayTile:1b,CustomName:'{"text":"Chest Menu"}',DisplayState:{Name:"minecraft:air"},Silent:1b,Tags:["menu_chest"]}
-item replace entity @e[tag=menu_chest] container.13 with minecraft:barrier
 ```
 
 **Description** <br>
