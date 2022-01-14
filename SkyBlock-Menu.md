@@ -1,3 +1,4 @@
+![SkyBlock Menu](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/2022-01-13_19-14-13.gif)
 
 ```
 ## init.mcfunction ##
