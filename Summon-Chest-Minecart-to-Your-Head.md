@@ -1,8 +1,8 @@
 ![Summon Chest Minecart](https://github.com/kirbycope/CopeCraft/raw/main/_documentation/teleport-chest-minecart.gif)
 
 ```
-# load.mcfunction #
-item replace entity @p hotbar.8 with nether_star{display:{Name:'[{"text":"Menu","italic":false}]',Lore:['[{"text":"Use this item to open the menu.","italic":false}]']},HideFlags:1} 1
+# init.mcfunction #
+item replace entity @s hotbar.8 with minecraft:nether_star{display:{Name:'[{"text":"Menu","italic":false}]',Lore:['[{"text":"Use this item to open the menu.","italic":false}]']},HideFlags:32,MenuStar:1b} 1
 ```
 
 ```
