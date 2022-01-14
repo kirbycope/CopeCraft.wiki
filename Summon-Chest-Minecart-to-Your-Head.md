@@ -18,5 +18,4 @@ execute unless entity @e[tag=menu_chest] at @s run summon minecraft:chest_mineca
 ```
 
 **Description** <br>
-First, a `chest_minecart` (with an invisible chest) is summoned to a "safe" place.
-Then, if the player is holding a `nether_star` (with the name "Menu"), then the `chest_minecart` is summoned to the player's head. Then if the player clicks while in the chest, a "Menu" can be shown by manipulating the inventory.
+If the player is holding a `nether_star` (with the name "Menu"), then the `chest_minecart` is summoned to the player's head. Then if the player clicks while in the chest, a "Menu" can be shown by manipulating the inventory.
