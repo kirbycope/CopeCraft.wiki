@@ -1,7 +1,7 @@
 Welcome to the CopeCraft wiki!
 
-Tools
-https://mcstacker.net/
-https://minecraft.tools/en/
-https://minecraft-heads.com/player-heads
-https://www.digminecraft.com/generators/villager_trade.php
+## Tools
+* https://mcstacker.net/
+* https://minecraft.tools/en/
+* https://minecraft-heads.com/player-heads
+* https://www.digminecraft.com/generators/villager_trade.php
